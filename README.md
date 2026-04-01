@@ -19,6 +19,8 @@ Swift 코드베이스에서 팀 컨벤션과 안티패턴을 잡기 위한 경�
 
 - `avoid_force_unwrap`
   `!` 기반 force unwrap / implicitly unwrapped optional 패턴을 경고합니다.
+- `avoid_side_effect_in_body`
+  SwiftUI `body`와 `ViewBuilder` 안에서 직접 실행되는 side effect를 경고합니다. `.task`, `.onAppear`, `.onChange`, `Button` 액션 같은 callback 클로저는 허용합니다.
 
 ## 사용법
 
